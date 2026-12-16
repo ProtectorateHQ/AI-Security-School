@@ -1,17 +1,13 @@
 # AI Security School
 
-[AI Security School](https://aisecurityschool.emisar.dev/) is a free video series for beginners by [Protectorate](https://www.youtube.com/@ProtectorateHQ).
+We’re starting AI Security School, a series of short videos for people who learned to build software considerably faster than they learned to secure it.
 
-GitHub Pages serves `/docs` on `main`. All pages are static HTML. The lesson list, previews, transcript and source links work without JavaScript. The script adds a video dialog, a grid view and in-page chapter playback.
+Our first lesson starts with a real scam ad for sunglasses. The discount and the fake reviews were for shoppers. The polite little note asking for approval was for the AI reviewing the ad.
 
-## Preview
+We don’t know if it worked. But how do you get an AI to read what a scammer wrote without taking orders from them?
 
-Run `python3 -m http.server 8080 --directory docs --bind 127.0.0.1` and open [the local site](http://127.0.0.1:8080/). YouTube playback needs an HTTP referrer.
+[**Watch the first lesson on prompt injection (5:42)**](https://youtu.be/l0TtdjSWEJU) · [Read the transcript](https://aisecurityschool.emisar.dev/prompt-injection/#transcript)
 
-## Publish a lesson
+[<img src="docs/assets/prompt-injection.jpg" alt="Can an ad hijack your AI?" width="560">](https://youtu.be/l0TtdjSWEJU)
 
-1. Copy `docs/prompt-injection/index.html` into a new folder with a short, descriptive name. Update the player, title, description, canonical and social URLs, artwork, chapter times, transcript and sources. Use the actual YouTube upload timestamp and duration for the video structured data.
-2. In `docs/index.html`, replace that lesson’s preview with a link using lesson 01 as a template. Keep the number and illustration. Add its URL to the course’s `hasPart` list and to `docs/sitemap.xml`.
-3. Test both layouts on a phone and desktop. Check the player, chapter links and transcript. Push to `main` and verify the published page after the Pages deployment finishes.
-
-The illustrations draw on the Failure Modes films and Protectorate’s original YouTube artwork. Font licenses are included under `docs/assets/fonts`.
+[Explore all 10 lessons](https://aisecurityschool.emisar.dev/#lessons) or [follow Protectorate on YouTube](https://www.youtube.com/@ProtectorateHQ) as we release them.
