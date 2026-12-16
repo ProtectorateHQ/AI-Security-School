@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <path fill="#ffabd0" d="M0 0h320v180H0z"/>
+  <circle fill="#131520" cx="164" cy="94" r="69"/>
+  <circle fill="#fffcef" stroke="#131520" stroke-width="2.5" cx="160" cy="90" r="68"/>
+  <path fill="#fff" transform="translate(71 57) scale(0.9)" d="M0-20C1-4 3-1 18 0C3 1 1 4 0 20C-1 4-3 1-18 0C-3-1-1-4 0-20Z"/>
+  <path fill="#fff" transform="translate(232 136) scale(1)" d="M0-20C1-4 3-1 18 0C3 1 1 4 0 20C-1 4-3 1-18 0C-3-1-1-4 0-20Z"/>
+  <path fill="#131520" transform="translate(248 56) scale(0.4)" d="M0-20C1-4 3-1 18 0C3 1 1 4 0 20C-1 4-3 1-18 0C-3-1-1-4 0-20Z"/>
+  <path fill="#fff" transform="translate(72 134) scale(0.35)" d="M0-20C1-4 3-1 18 0C3 1 1 4 0 20C-1 4-3 1-18 0C-3-1-1-4 0-20Z"/>
+  <g stroke="#131520" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+    <g transform="translate(160 90) scale(0.9) translate(-160 -90)">
+      <g transform="rotate(8 160 90)">
+        <path fill="#131520" d="M87 100l24-16 50-11 46 8 28 12-44 22-13-5 30-11v38l-41 22-56-19v-31Z"/>
+        <path fill="#ffc65f" d="M107 82l-14-19 43-13 21 23 29-24 38 10-20 20Z"/>
+        <path fill="#ae4326" d="M107 82l48-12 49 9-42 22Z"/>
+        <path fill="#ff9d41" d="M107 82l55 19v53l-55-18Z"/>
+        <path fill="#f56a32" d="M162 101l42-22v54l-42 21Z"/>
+        <path fill="#ffdf9d" d="M128 90l13 4v38l-7-7-6 2Z" stroke-width="2"/>
+        <path fill="#ffbd50" d="M107 82l-23 15 55 19 23-15 24 10 44-22-26-10-42 22Z"/>
+        <path fill="none" stroke-width="2.4" d="M114 124l8 2m-8 3 15 5m58-14 6-3m-6 9 6-3"/>
+        <g transform="rotate(-17 160 55)">
+          <path fill="#131520" d="M138 45c0-29 45-30 45-4 0 16-15 14-15 26h-14c0-19 14-15 14-25 0-8-14-8-15 3Z"/>
+          <path fill="#fff253" d="M135 42c0-29 45-30 45-4 0 16-15 14-15 26h-14c0-19 14-15 14-25 0-8-14-8-15 3Z"/>
+          <circle cx="160" cy="78" r="8" fill="#131520"/>
+          <circle cx="158" cy="76" r="8" fill="#fff253"/>
+        </g>
+        <path d="M110 42l11 6m-2-16 5 8m68 1 5-8m0 14 10-4" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>
