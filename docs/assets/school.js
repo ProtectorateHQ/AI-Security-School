@@ -13,6 +13,7 @@ if (lessons) {
 }
 
 const frame = document.querySelector('[data-embed]')
+const playerTitle = frame.querySelector('iframe')?.title || frame.dataset.lesson
 let youtube
 let apiRequested = false
 
@@ -62,7 +63,7 @@ function play(start) {
   }
   clearPlayer()
   const player = document.createElement('iframe')
-  player.title = 'How Prompt Injection Works, Explained With a Real Scam'
+  player.title = playerTitle
   player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'
   player.allowFullscreen = true
   player.referrerPolicy = 'strict-origin-when-cross-origin'

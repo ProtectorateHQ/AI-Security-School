@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How a Slow Login Exposed the XZ Backdoor | AI Security School</title>
+  <meta name="description" content="Why did a Linux login take half a second longer? Follow the clues to the XZ backdoor and see how a supply chain attack can reach a coding agent before its first test.">
+  <link rel="canonical" href="https://aisecurityschool.emisar.dev/supply-chain-attacks/">
+  <meta name="theme-color" content="#faf8f1">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="video.other">
+  <meta property="og:site_name" content="AI Security School">
+  <meta property="og:title" content="How a Slow Login Exposed the XZ Backdoor | AI Security School">
+  <meta property="og:url" content="https://aisecurityschool.emisar.dev/supply-chain-attacks/">
+  <meta property="og:description" content="Why did a Linux login take half a second longer? Follow the clues to the XZ backdoor and see how a supply chain attack can reach a coding agent before its first test.">
+  <meta property="og:image" content="https://aisecurityschool.emisar.dev/assets/supply-chain-attacks.jpg">
+  <meta property="og:image:alt" content="Would you notice 0.5s? A yellow stopwatch against a blue background.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/school.css">
+  <script src="../assets/school.js" defer></script>
+  <script src="../assets/analytics.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "How a Slow Login Exposed the XZ Backdoor",
+  "description": "Why did a Linux login take half a second longer? Follow the clues to the XZ backdoor and see how a supply chain attack can reach a coding agent before its first test.",
+  "url": "https://aisecurityschool.emisar.dev/supply-chain-attacks/",
+  "thumbnailUrl": "https://aisecurityschool.emisar.dev/assets/supply-chain-attacks.jpg",
+  "uploadDate": "2026-12-16T17:08:51-08:00",
+  "duration": "PT5M13S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/DRKqFIXLcUw",
+  "sameAs": "https://www.youtube.com/watch?v=DRKqFIXLcUw",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "Organization",
+    "name": "Protectorate",
+    "url": "https://github.com/ProtectorateHQ"
+  }
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="../"><svg aria-hidden="true" viewBox="0 0 115 75"><path d="M27 0h21L21 75H0ZM93 0h21L87 75H66Z"/><path d="M46.32 38h21L54 75H33Z" fill="#ff4c26"/></svg>AI Security School</a>
+  <nav aria-label="Main"><a href="../#lessons">Lessons</a><a href="../#about">About</a>
+    <a class="channel" href="https://www.youtube.com/@ProtectorateHQ" aria-label="Protectorate on YouTube"><svg aria-hidden="true" class="i youtube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="#f32619" stroke="none" d="M23.5 6.14a3.02 3.02 0 0 0-2.12-2.12C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.52A3.02 3.02 0 0 0 .5 6.14C0 8.02 0 12 0 12s0 3.98.5 5.86a3.02 3.02 0 0 0 2.12 2.12c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3.02 3.02 0 0 0 2.12-2.12C24 15.98 24 12 24 12s0-3.98-.5-5.86Z"/><path d="m9.6 15.67 6.24-3.67L9.6 8.33Z" stroke="none" fill="white"/></svg><span>YouTube</span><svg aria-hidden="true" class="i external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+</header>
+<main id="main" class="wrap watch">
+  <a class="return" href="../#lessons"><svg aria-hidden="true" class="i back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6-6-6 6 6 6"/></svg> All lessons</a>
+  <div class="watch-layout">
+    <article>
+      <div id="player" class="frame" data-lesson="Supply chain attacks" data-embed="https://www.youtube-nocookie.com/embed/DRKqFIXLcUw">
+        <iframe src="https://www.youtube-nocookie.com/embed/DRKqFIXLcUw?enablejsapi=1&amp;origin=https%3A%2F%2Faisecurityschool.emisar.dev" title="How a Slow Login Exposed the XZ Backdoor" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      </div>
+      <div class="meta"><span class="kicker">Lesson 02 &nbsp; / &nbsp; 5:13</span>
+        <a href="https://www.youtube.com/watch?v=DRKqFIXLcUw">Watch on YouTube <svg aria-hidden="true" class="i external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <h1>How a slow login exposed the XZ backdoor</h1>
+      <p class="deck">Why did a Linux login take half a second longer? Follow the clues to the XZ backdoor and see how a supply chain attack can reach a coding agent before its first test.</p>
+    </article>
+    <nav class="chapters" aria-label="Video chapters">
+      <h2>Chapters</h2>
+      <ol>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=0s" data-seek="0"><time datetime="PT0S">0:00</time> Listen to the two login attempts</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=37s" data-seek="37"><time datetime="PT37S">0:37</time> What Andres Freund noticed</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=66s" data-seek="66"><time datetime="PT66S">1:06</time> How XZ became part of a Linux login</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=105s" data-seek="105"><time datetime="PT105S">1:45</time> How seven packages turned into 344</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=133s" data-seek="133"><time datetime="PT133S">2:13</time> What a digital signature proves</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=169s" data-seek="169"><time datetime="PT169S">2:49</time> Which code did SolarWinds build?</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=222s" data-seek="222"><time datetime="PT222S">3:42</time> What two identical builds can tell you</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=259s" data-seek="259"><time datetime="PT259S">4:19</time> What runs before a coding agent’s first test?</a></li>
+      </ol>
+      <a href="#transcript"><svg aria-hidden="true" class="i down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg> Full transcript</a>
+    </nav>
+  </div>
+  <div class="reading">
+    <section class="notes">
+      <h2>What is a software supply chain attack?</h2>
+      <p>In a software supply chain attack, someone tampers with a tool or package that other software depends on. On some Linux systems, the program that handles remote logins used a library that depended on XZ, a tool for compressing files. That’s how code from XZ could run even when the computer turned someone away.</p>
+      <p>How did two official XZ releases pass a digital signature check? The files matched what the maintainer signed. They already contained the backdoor when the maintainer signed them.</p>
+      <h3>What can run before your first test?</h3>
+      <p>Say you ask a coding agent to run your tests. It needs a package, and that package runs a script during installation. What files can the script read? The answer depends on what you gave the agent access to before it started.</p>
+      <p>In the lesson, we use <a href="https://coop.dryga.com/coding-agent-sandboxes.html">co:op</a> to install packages and run tests inside a sandbox. We keep SSH keys and cloud credentials outside it. A secret you put in the project folder can still be readable inside the sandbox.</p>
+      <h3>Sources and examples</h3>
+      <p>The opening tones are 299 and 807 milliseconds apart, based on Andres Freund’s measurements. Our count of 344 installed packages includes development tools. We also built the co:op command-line tool twice on the same Mac, using separate folders and build caches. All 35,702,962 bytes matched.</p>
+      <ul>
+        <li><a href="https://www.openwall.com/lists/oss-security/2024/03/29/4">Andres Freund’s original report and login timings</a></li>
+        <li><a href="https://tukaani.org/xz-backdoor/">The XZ project’s account of the signed releases</a></li>
+        <li><a href="https://www.crowdstrike.com/en-us/blog/sunspot-malware-technical-analysis/">CrowdStrike’s investigation of the SolarWinds build system</a></li>
+        <li><a href="https://reproducible-builds.org/docs/definition/">What makes a build reproducible?</a></li>
+      </ul>
+    </section>
+    <section id="transcript">
+      <h2>Full transcript</h2>
+      <section id="part-0">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=0s" data-seek="0"><time datetime="PT0S">0:00</time> Listen to the two login attempts</a></h3>
+        <p>Listen to these two login attempts. Same computer, same made-up name. The first sound is when you ask to get in. The second is when the computer says no. Here’s the first attempt. <em>[Two quick tones]</em> And here’s the second. <em>[Two tones farther apart]</em></p>
+        <p>Hear that little pause? The first time, the computer took about three tenths of a second to say no. The second time, it took eight tenths. Now, you could easily spend half a second waiting for a reply over Wi-Fi. Except here, the computer was talking to itself. <em>[Piano theme]</em></p>
+      </section>
+      <section id="part-37">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=37s" data-seek="37"><time datetime="PT37S">0:37</time> What Andres Freund noticed</a></h3>
+        <p>Those are real timings. They come from an email a software engineer named Andres Freund sent in March of 2024. He’d noticed that his computer was doing an awful lot of work just to turn somebody away. And a tool he used to catch programming mistakes kept flagging errors.</p>
+        <p>So he went looking for a problem with the login program. And he ended up warning people about a tool for making files smaller. Now, hang on. Why would you need to compress a file to log in?</p>
+      </section>
+      <section id="part-66">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=66s" data-seek="66"><time datetime="PT66S">1:06</time> How XZ became part of a Linux login</a></h3>
+        <p>Well, you don’t. But when the login program starts up, it has a few other jobs to do. On some Linux systems, it has to let the system know it’s ready. So it borrows a little code from a library. And that library depends on another one, which comes with a compression tool called XZ. So even if you never compress a thing, code from XZ can still run before the computer decides whether to let you in.</p>
+        <p>And somebody had put a backdoor into two releases of XZ. That could let an outsider in without going through the usual checks. That’s what’s called a supply chain attack. They got to the login program through something it depended on.</p>
+      </section>
+      <section id="part-105">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=105s" data-seek="105"><time datetime="PT105S">1:45</time> How seven packages turned into 344</a></h3>
+        <p>Modern software relies on other people’s code. And each package you use can bring in more packages of its own.</p>
+        <p>We started a new Next.js app in JavaScript. It listed seven packages. Guess how many we installed. 344, including development tools. With TypeScript, it was 349.</p>
+        <p>Instead of breaking into your computer directly, somebody slips their code into software you already trust.</p>
+      </section>
+      <section id="part-133">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=133s" data-seek="133"><time datetime="PT133S">2:13</time> What a digital signature proves</a></h3>
+        <p>So how do you avoid a bad copy of XZ? Well, you could go straight to the people who make it. But these were the official releases. One of the people who maintained XZ had even signed them.</p>
+        <p>Here’s what that signature tells you. The file you downloaded is the same one they signed. But what if the bad code was already in there? In fact, one piece of the backdoor was only in the archive they shipped. Even if you’d reviewed every change in the Git repository, you’d have missed that piece.</p>
+        <p>Freund caught it early. Debian, for instance, had it in testing. It hadn’t made it into the stable release.</p>
+      </section>
+      <section id="part-169">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=169s" data-seek="169"><time datetime="PT169S">2:49</time> Which code did SolarWinds build?</a></h3>
+        <p>So let’s say you do check the code, and it looks fine. How do you know that’s the code that actually got built? Well, you could build it yourself on a separate machine, and compare your copy with the one they shipped. Here’s why. What if someone got control of the build machine, where the compiler turns that code into a program?</p>
+        <p>Back in 2020, a company called SolarWinds shipped a signed update for a product called Orion. Watch what happened to this one file on the computer that built the update. Just before the compiler read it, a malicious program swapped in a different copy. Then it put the original back. If you’d checked the file before the build, or after it, you’d have seen the same thing. But the compiler read this one, and the backdoor went out in the update.</p>
+        <p>And the damage went well beyond SolarWinds. Nine U.S. federal agencies were compromised in the attack.</p>
+      </section>
+      <section id="part-222">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=222s" data-seek="222"><time datetime="PT222S">3:42</time> What two identical builds can tell you</a></h3>
+        <p>Now, a clean build of Orion could’ve exposed that swap. But first, you need to know what a match looks like. Even a timestamp can make two perfectly good builds look different.</p>
+        <p>That’s why you want a reproducible build. With the same code, tools and settings, you get exactly the same file. We built our own command-line tool twice. Over 35 million bytes, and every one matched.</p>
+        <p>Of course, if both builds include the same bad library, they’ll match, too. So rebuilding can tell you whether you got the same program. It can’t tell you whether you’d want to run it.</p>
+      </section>
+      <section id="part-259">
+        <h3><a href="https://www.youtube.com/watch?v=DRKqFIXLcUw&amp;t=259s" data-seek="259"><time datetime="PT259S">4:19</time> What runs before a coding agent’s first test?</a></h3>
+        <p>And sometimes you run somebody else’s code a lot sooner than you think. Remember those two logins? <em>[The two pairs of tones repeat]</em> Both times, the computer said no. But by the time you heard that second sound, it had already run code from a compression library.</p>
+        <p>Say you ask your coding agent to run the tests. First, it installs a package the tests need. When can that code start running? Well, some packages run code as soon as you install them. So you want them isolated from the start.</p>
+        <p>That’s why we built Coop. Your coding agent installs packages, builds the app and runs tests inside a sandbox. Your SSH keys and cloud credentials stay outside, where a compromised package can’t read them. Then review the changes before you push. <em>[Closing music]</em></p>
+      </section>
+    </section>
+    <a href="../#lessons" class="button"><svg aria-hidden="true" class="i back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6-6-6 6 6 6"/></svg> All lessons</a>
+  </div>
+</main>
+<footer class="wrap">
+  <span>Made by <a href="https://github.com/ProtectorateHQ">Protectorate</a></span>
+  <nav aria-label="Protectorate products">
+    <a href="https://emisar.dev/">Emisar <svg aria-hidden="true" class="i external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://ryker.emisar.dev/">Ryker <svg aria-hidden="true" class="i external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a href="https://coop.dryga.com/">Coop <svg aria-hidden="true" class="i external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -39,15 +39,16 @@
     }).catch(() => {}) // Blocked analytics must never interrupt navigation.
   }
 
-  track('page_viewed', { title: document.title })
+  const container = document.querySelector('[data-embed]')
+  const video = { video_id: container.dataset.embed.split('/').pop(), lesson: container.dataset.lesson }
+  const lessonPage = container.closest('article') ? video : {}
+  track('page_viewed', { title: document.title, ...lessonPage })
   for (const preview of document.querySelectorAll('.lessons details')) {
     preview.addEventListener('toggle', () => {
       if (preview.open) track('lesson_preview_opened', { lesson: preview.querySelector('strong').textContent })
     })
   }
 
-  const container = document.querySelector('[data-embed]')
-  const video = { video_id: container.dataset.embed.split('/').pop(), lesson: 'Prompt injection' }
   const products = new Map([
     ['emisar.dev', 'Emisar'],
     ['ryker.emisar.dev', 'Ryker'],
@@ -58,12 +59,14 @@
     if (!link) return
     const product = products.get(link.hostname)
     if (product) {
-      track('product_link_clicked', { product, source: link.closest('footer') ? 'footer' : 'lesson' })
+      track('product_link_clicked', { ...lessonPage, product, source: link.closest('footer') ? 'footer' : 'lesson' })
     } else if (link.hasAttribute('data-seek')) {
       track('chapter_selected', { ...video, seconds: Number(link.dataset.seek),
         source: link.closest('#transcript') ? 'transcript' : 'chapters' })
     } else if (link.hostname === 'www.youtube.com') {
-      track('youtube_link_clicked', { destination: link.pathname === '/watch' ? 'video' : 'channel' })
+      track('youtube_link_clicked', link.pathname === '/watch'
+        ? { ...video, destination: 'video' }
+        : { destination: 'channel' })
     } else if (link.hash === '#transcript') {
       track('transcript_selected', video)
     }

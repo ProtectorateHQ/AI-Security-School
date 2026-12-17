@@ -10,4 +10,10 @@ We don’t know if it worked. But how do you get an AI to read what a scammer wr
 
 [<img src="docs/assets/prompt-injection.jpg" alt="Can an ad hijack your AI?" width="560">](https://youtu.be/l0TtdjSWEJU)
 
+In our second lesson, you’ll hear two failed login attempts. One took half a second longer. When Andres Freund went looking for the reason, he found a backdoor in XZ, a tool for compressing files. What was it doing in a login?
+
+[**Watch the second lesson on supply chain attacks (5:13)**](https://youtu.be/DRKqFIXLcUw) · [Read the transcript](https://aisecurityschool.emisar.dev/supply-chain-attacks/#transcript)
+
+[<img src="docs/assets/supply-chain-attacks.jpg" alt="Would you notice 0.5s?" width="560">](https://youtu.be/DRKqFIXLcUw)
+
 [Explore all 10 lessons](https://aisecurityschool.emisar.dev/#lessons) or [follow Protectorate on YouTube](https://www.youtube.com/@ProtectorateHQ) as we release them.

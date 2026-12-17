@@ -121,7 +121,7 @@ iframe {display:block;width:100%;height:100%;border:none}
 .watch-layout {display:grid;gap:4%;grid-template-columns:2.3fr 1fr;margin:28px 0 48px}
 .watch .frame {border-radius:10px}
 .meta {margin:24px 0 16px;font-size:15px;font-weight:600}
-.watch h1 {font-size:clamp(36px,3.5vw,54px);margin-bottom:16px}
+.watch h1 {font-size:clamp(36px,3.5vw,54px);margin-bottom:16px;text-wrap:balance}
 .chapters h2 {font-size:29px;margin:0 0 14px}
 .chapters ol {border-top:1.5px solid}
 .chapters li {border-bottom:1px solid var(--rule)}

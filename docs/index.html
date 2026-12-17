@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Security School – Free AI Security Course for Beginners</title>
-  <meta name="description" content="Learn how prompt injection, supply chain attacks and runaway automation work in ten short video lessons. Watch the first lesson or read the transcript for free.">
+  <meta name="description" content="Learn how prompt injection and software supply chain attacks work through real incidents. Watch free AI security lessons with chapters, transcripts and sources.">
   <link rel="canonical" href="https://aisecurityschool.emisar.dev/">
   <meta name="theme-color" content="#faf8f1">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="AI Security School">
   <meta property="og:title" content="AI Security School – Free AI Security Course for Beginners">
   <meta property="og:url" content="https://aisecurityschool.emisar.dev/">
-  <meta property="og:description" content="Learn how prompt injection, supply chain attacks and runaway automation work in ten short video lessons. Watch the first lesson or read the transcript for free.">
+  <meta property="og:description" content="Learn how prompt injection and software supply chain attacks work through real incidents. Watch free AI security lessons with chapters, transcripts and sources.">
   <meta property="og:image" content="https://aisecurityschool.emisar.dev/assets/prompt-injection.jpg">
   <meta property="og:image:alt" content="Can an ad hijack your AI? A pair of sunglasses with glowing eyes.">
   <meta name="twitter:card" content="summary_large_image">
@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "AI Security School",
-  "description": "Learn how prompt injection, supply chain attacks and runaway automation work in ten short video lessons. Watch the first lesson or read the transcript for free.",
+  "description": "Learn how prompt injection and software supply chain attacks work through real incidents. Watch free AI security lessons with chapters, transcripts and sources.",
   "url": "https://aisecurityschool.emisar.dev/",
   "inLanguage": "en",
   "isAccessibleForFree": true,
@@ -40,6 +40,11 @@
       "@type": "LearningResource",
       "name": "Prompt injection",
       "url": "https://aisecurityschool.emisar.dev/prompt-injection/"
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Supply chain attacks",
+      "url": "https://aisecurityschool.emisar.dev/supply-chain-attacks/"
     }
   ]
 }
@@ -87,27 +92,24 @@
       </a>
     </li>
     <li id="lesson-02">
-      <details>
-        <summary class="row">
+      <a class="row live" href="supply-chain-attacks/">
         <span class="no">02</span>
         <img class="tile" src="assets/02.svg" alt="" width="320" height="180" >
         <span class="copy"><strong>Supply chain attacks</strong><span>Half a second of extra login time led an engineer to a backdoor in XZ.</span></span>
-        <span class="status">Coming soon</span>
-        <span class="action"><svg aria-hidden="true" class="i plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></span>
-        </summary>
-        <p class="preview">What does a tool for compressing files have to do with logging in? Follow the chain of software dependencies that connected the two, then see what a digital signature can tell you about a download.</p>
-      </details>
+        <span class="status"><time datetime="PT5M13S">5:13</time></span>
+        <span class="action"><svg aria-hidden="true" class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 4.4C5 2.77 6.38 2.22 7.62 2.98L20 10.55c1.27.78 1.27 2.12 0 2.9L7.62 21.02C6.38 21.78 5 21.23 5 19.6Z"/></svg></span>
+      </a>
     </li>
     <li id="lesson-03">
       <details>
         <summary class="row">
         <span class="no">03</span>
         <img class="tile" src="assets/03.svg" alt="" width="320" height="180" >
-        <span class="copy"><strong>Runaway automation</strong><span>Knight Capital’s trading software kept buying shares. Would you roll it back?</span></span>
+        <span class="copy"><strong>Excessive agency</strong><span>You clicked “Always approve” to run tests. What else did you just allow?</span></span>
         <span class="status">Coming soon</span>
         <span class="action"><svg aria-hidden="true" class="i plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></span>
         </summary>
-        <p class="preview">You asked for 100 shares and got 60. If two pieces of software each think they should buy 40 more, you have a problem. Find out why the order total matters more than any one trade.</p>
+        <p class="preview">You want your coding agent to run the tests without asking you every time. What if that same permission lets it run any command in the project? See how to limit what it can change on your computer and on your servers.</p>
       </details>
     </li>
     <li id="lesson-04">
@@ -207,7 +209,7 @@
 </main>
 <dialog aria-label="Lesson 01 · Prompt injection">
   <div class="player-head"><strong>01 &nbsp; / &nbsp; Prompt injection</strong><form method="dialog"><button aria-label="Close video"><svg aria-hidden="true" class="i close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button></form></div>
-  <div class="frame" data-embed="https://www.youtube-nocookie.com/embed/l0TtdjSWEJU"></div>
+  <div class="frame" data-lesson="Prompt injection" data-embed="https://www.youtube-nocookie.com/embed/l0TtdjSWEJU"></div>
   <div class="player-links"><a href="prompt-injection/">Chapters &amp; transcript <svg aria-hidden="true" class="i arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a href="https://www.youtube.com/watch?v=l0TtdjSWEJU">YouTube <svg aria-hidden="true" class="i external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 </dialog>
 <footer class="wrap">
