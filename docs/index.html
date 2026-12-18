@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Security School – Free AI Security Course for Beginners</title>
-  <meta name="description" content="Learn how prompt injection and software supply chain attacks work through real incidents. Watch free AI security lessons with chapters, transcripts and sources.">
+  <meta name="description" content="Learn about prompt injection, software supply chain attacks and AI agent permissions through real incidents. Free video lessons with chapters and transcripts.">
   <link rel="canonical" href="https://aisecurityschool.emisar.dev/">
   <meta name="theme-color" content="#faf8f1">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="AI Security School">
   <meta property="og:title" content="AI Security School – Free AI Security Course for Beginners">
   <meta property="og:url" content="https://aisecurityschool.emisar.dev/">
-  <meta property="og:description" content="Learn how prompt injection and software supply chain attacks work through real incidents. Watch free AI security lessons with chapters, transcripts and sources.">
+  <meta property="og:description" content="Learn about prompt injection, software supply chain attacks and AI agent permissions through real incidents. Free video lessons with chapters and transcripts.">
   <meta property="og:image" content="https://aisecurityschool.emisar.dev/assets/prompt-injection.jpg">
   <meta property="og:image:alt" content="Can an ad hijack your AI? A pair of sunglasses with glowing eyes.">
   <meta name="twitter:card" content="summary_large_image">
@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "AI Security School",
-  "description": "Learn how prompt injection and software supply chain attacks work through real incidents. Watch free AI security lessons with chapters, transcripts and sources.",
+  "description": "Learn about prompt injection, software supply chain attacks and AI agent permissions through real incidents. Free video lessons with chapters and transcripts.",
   "url": "https://aisecurityschool.emisar.dev/",
   "inLanguage": "en",
   "isAccessibleForFree": true,
@@ -45,6 +45,11 @@
       "@type": "LearningResource",
       "name": "Supply chain attacks",
       "url": "https://aisecurityschool.emisar.dev/supply-chain-attacks/"
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Excessive agency",
+      "url": "https://aisecurityschool.emisar.dev/excessive-agency/"
     }
   ]
 }
@@ -101,27 +106,24 @@
       </a>
     </li>
     <li id="lesson-03">
-      <details>
-        <summary class="row">
+      <a class="row live" href="excessive-agency/">
         <span class="no">03</span>
         <img class="tile" src="assets/03.svg" alt="" width="320" height="180" >
         <span class="copy"><strong>Excessive agency</strong><span>You clicked “Always approve” to run tests. What else did you just allow?</span></span>
-        <span class="status">Coming soon</span>
-        <span class="action"><svg aria-hidden="true" class="i plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></span>
-        </summary>
-        <p class="preview">You want your coding agent to run the tests without asking you every time. What if that same permission lets it run any command in the project? See how to limit what it can change on your computer and on your servers.</p>
-      </details>
+        <span class="status"><time datetime="PT5M59S">5:59</time></span>
+        <span class="action"><svg aria-hidden="true" class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 4.4C5 2.77 6.38 2.22 7.62 2.98L20 10.55c1.27.78 1.27 2.12 0 2.9L7.62 21.02C6.38 21.78 5 21.23 5 19.6Z"/></svg></span>
+      </a>
     </li>
     <li id="lesson-04">
       <details>
         <summary class="row">
         <span class="no">04</span>
         <img class="tile" src="assets/04.svg" alt="" width="320" height="180" >
-        <span class="copy"><strong>CI/CD attacks</strong><span>A developer fixes one typo. Why does the build run different code?</span></span>
+        <span class="copy"><strong>CI/CD attacks</strong><span>How did a pull request title help make hundreds of private projects public?</span></span>
         <span class="status">Coming soon</span>
         <span class="action"><svg aria-hidden="true" class="i plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></span>
         </summary>
-        <p class="preview">A version tag in GitHub Actions works like a bookmark. Someone can move it after you review the code. The changed-files incident shows why teams pin the exact version they checked.</p>
+        <p class="preview">A check was supposed to read a pull request title. Why could it also change files? Follow the Nx incident and see how to check what your own GitHub Actions workflows can do.</p>
       </details>
     </li>
     <li id="lesson-05">

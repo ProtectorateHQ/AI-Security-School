@@ -16,4 +16,10 @@ In our second lesson, you’ll hear two failed login attempts. One took half a s
 
 [<img src="docs/assets/supply-chain-attacks.jpg" alt="Would you notice 0.5s?" width="560">](https://youtu.be/DRKqFIXLcUw)
 
+By the third time your coding agent asks to run the tests, you’re halfway through writing an email. You click “Always approve.” Did you just say yes to the tests, or to every command in the project?
+
+[**Watch the third lesson on excessive agency (5:59)**](https://youtu.be/cyji8OYib64) · [Read the transcript](https://aisecurityschool.emisar.dev/excessive-agency/#transcript)
+
+[<img src="docs/assets/excessive-agency.jpg" alt="You approved what?" width="560">](https://youtu.be/cyji8OYib64)
+
 [Explore all 10 lessons](https://aisecurityschool.emisar.dev/#lessons) or [follow Protectorate on YouTube](https://www.youtube.com/@ProtectorateHQ) as we release them.

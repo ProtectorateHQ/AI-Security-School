@@ -62,7 +62,7 @@
       track('product_link_clicked', { ...lessonPage, product, source: link.closest('footer') ? 'footer' : 'lesson' })
     } else if (link.hasAttribute('data-seek')) {
       track('chapter_selected', { ...video, seconds: Number(link.dataset.seek),
-        source: link.closest('#transcript') ? 'transcript' : 'chapters' })
+        source: link.closest('#transcript') ? 'transcript' : link.closest('.notes') ? 'notes' : 'chapters' })
     } else if (link.hostname === 'www.youtube.com') {
       track('youtube_link_clicked', link.pathname === '/watch'
         ? { ...video, destination: 'video' }
