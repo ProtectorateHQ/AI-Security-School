@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aisecurityschool.emisar.dev/sitemap.xml
+Sitemap: https://aisecurityschool.protectorate.io/sitemap.xml

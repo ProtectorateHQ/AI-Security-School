@@ -1,6 +1,6 @@
 // Send only the school's explicit events. Never load tracking on local previews.
 (() => {
-  if (location.origin !== 'https://aisecurityschool.emisar.dev' ||
+  if (location.origin !== 'https://aisecurityschool.protectorate.io' ||
       navigator.doNotTrack === '1' || navigator.globalPrivacyControl ||
       !window.crypto?.randomUUID) return
 
